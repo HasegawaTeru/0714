@@ -4,10 +4,10 @@ struct A
 {
 	double a6;
 	uint64_t a9;
+	float a4;
 	int32_t a2;
 	uint32_t a7;
 	uint16_t a10;
-	float a4;
 	int8_t a1;
 	uint8_t a3;
 	uint8_t a5;
@@ -43,8 +43,6 @@ int main()
 	std::cout << sizeof(float) << std::endl;
 	std::cout << sizeof(double) << std::endl;
 	std::cout << sizeof(A) << std::endl;
-	std::cout << sizeof(B) << std::endl;
-	std::cout << sizeof(C) << std::endl;
 }
 
 //　変数の並べる順番によってメモリの無駄遣いになる場合がある
