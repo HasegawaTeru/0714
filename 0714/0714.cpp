@@ -1,20 +1,51 @@
-﻿// 0714.cpp : このファイルには 'main' 関数が含まれています。プログラム実行の開始と終了がそこで行われます。
-//
+﻿#include <iostream>
 
-#include <iostream>
+struct A
+{
+	int8_t a;
+	int32_t b;
+	int8_t c;
+	float aa;
+	double bb;
+	uint32_t d;
+	uint64_t cc;
+	uint16_t e;
+	uint8_t f;
+};
+
+struct B
+{
+	char a;
+	char b;
+	short d;
+	int c;
+};
+
+struct C
+{
+	int a;
+	short d;
+	char b;
+	char c;
+};
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	std::cout << sizeof(int8_t) << std::endl;
+	std::cout << sizeof(uint8_t) << std::endl;
+	std::cout << sizeof(int16_t) << std::endl;
+	std::cout << sizeof(uint16_t) << std::endl;
+	std::cout << sizeof(int32_t) << std::endl;
+	std::cout << sizeof(uint32_t) << std::endl;
+	std::cout << sizeof(int64_t) << std::endl;
+	std::cout << sizeof(uint64_t) << std::endl;
+	std::cout << sizeof(float) << std::endl;
+	std::cout << sizeof(double) << std::endl;
+	std::cout << sizeof(A) << std::endl;
+	std::cout << sizeof(B) << std::endl;
+	std::cout << sizeof(C) << std::endl;
 }
 
-// プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー
-// プログラムのデバッグ: F5 または [デバッグ] > [デバッグの開始] メニュー
-
-// 作業を開始するためのヒント: 
-//    1. ソリューション エクスプローラー ウィンドウを使用してファイルを追加/管理します 
-//   2. チーム エクスプローラー ウィンドウを使用してソース管理に接続します
-//   3. 出力ウィンドウを使用して、ビルド出力とその他のメッセージを表示します
-//   4. エラー一覧ウィンドウを使用してエラーを表示します
-//   5. [プロジェクト] > [新しい項目の追加] と移動して新しいコード ファイルを作成するか、[プロジェクト] > [既存の項目の追加] と移動して既存のコード ファイルをプロジェクトに追加します
-//   6. 後ほどこのプロジェクトを再び開く場合、[ファイル] > [開く] > [プロジェクト] と移動して .sln ファイルを選択します
+//　変数の並べる順番によってメモリの無駄遣いになる場合がある
+//　大きい型から並べると無駄が少ない
+//　基本的に4バイト空間に置かれるため8バイトと表記される int, char, char で6バイトではなく8バイトになる
