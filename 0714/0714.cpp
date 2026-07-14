@@ -2,15 +2,16 @@
 
 struct A
 {
-	int8_t a;
-	int32_t b;
-	int8_t c;
-	float aa;
-	double bb;
-	uint32_t d;
-	uint64_t cc;
-	uint16_t e;
-	uint8_t f;
+	double a6;
+	uint64_t a9;
+	int32_t a2;
+	uint32_t a7;
+	uint16_t a10;
+	float a4;
+	int8_t a1;
+	uint8_t a3;
+	uint8_t a5;
+	uint8_t a8;
 };
 
 struct B
